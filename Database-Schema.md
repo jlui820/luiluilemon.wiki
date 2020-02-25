@@ -1,4 +1,4 @@
-`Users Table`
+**## `Users Table`**
 
 | column name     | data type | details               |
 |-----------------|-----------|-----------------------|
@@ -15,7 +15,7 @@
 -index on session_token, unique: true
 
 
-`Products Table`
+**## `Products Table`**
 
 | column_name | data type | details               |
 |-------------|-----------|-----------------------|
@@ -31,7 +31,7 @@
 
 -index on id, unique: true
 
-`Shopping Cart`
+**## `Shopping Cart`**
 
 | column_name | data type | details     |
 |-------------|-----------|-------------|
@@ -46,7 +46,7 @@
 -index on product_id, 
 
 
-`Reviews Table`
+**## `Reviews Table`**
 
 | column_name | data type | details               |
 |-------------|-----------|-----------------------|
