@@ -1,5 +1,8 @@
 ## API End Points
 
+HTML
+* Get /StaticPagesController#root
+
 Users
 
 * GET /api/users - Return user
