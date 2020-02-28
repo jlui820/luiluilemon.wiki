@@ -3,8 +3,6 @@
 HTML
 * Get /StaticPagesController#root
 
-API Endpoints
-
 Users
 
 * GET /api/users - Return user
