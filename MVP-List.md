@@ -1,1 +1,1 @@
-### Hosting on Heroku | Day 1
+### 1. Hosting on Heroku | Day 1
