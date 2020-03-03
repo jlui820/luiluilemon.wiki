@@ -30,9 +30,9 @@
 * `DELETE /api/reviews/:id Delete review`
 
 ### Cart
-* `GET /api/users/cart Return Users shopping cart
-* `POST /api/users/cart/ ADD item to users shopping cart
-* `DELETE /api/users/cart/id  Remove Item from cart
+* `GET /api/users/cart Return Users shopping cart`
+* `POST /api/users/cart/ ADD item to users shopping cart`
+* `DELETE /api/users/cart/id  Remove Item from cart`
 
 ### Categories
 
