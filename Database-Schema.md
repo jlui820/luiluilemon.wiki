@@ -26,8 +26,12 @@
 | `details`     | string    | not null              | 
 | `price`       | integer   | not null              |
 
+
+change to category
 -index on id, unique: true
 -index on category_id
+
+
 
 `shopping_cart`
 
@@ -54,14 +58,5 @@
 
 -index on user_id, 
 -index on product_id,
-
-`category`
-| column name   | data type | details               |
-|---------------|-----------|-----------------------|
-| `id`          | integer   | not null, primary key |
-| `Women`       | string    | not null              |
-| `Men`         | string    | not null              |
-| `Accessories` | string    | not null              |
-
 
 
