@@ -32,7 +32,7 @@
 ### Cart
 * `GET /api/users/cart Return Users shopping cart`
 * `POST /api/users/cart/ ADD item to users shopping cart`
-* `DELETE /api/users/cart/id  Remove Item from cart`
+* `DELETE /api/users/cart/product_id Remove Item from cart`
 
 ### Categories
 
