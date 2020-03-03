@@ -1,4 +1,4 @@
-(https://github.com/jlui820/lululemon/wiki/MVP-List/_edit)Welcome to Lululemon clone
+Welcome to Lululemon clone
 
 * [MVP list](https://github.com/jlui820/lululemon/wiki/MVP-List)
 * [Database Schema](https://github.com/jlui820/lululemon/wiki/Database-Schema)
