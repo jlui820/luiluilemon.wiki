@@ -12,8 +12,5 @@ The following routes, defined in App, will render components between `NavBar` an
 * `/signup`
   * `SessionForm`
 * `/products`
-  * `ProductsIndex`
-     *`ProductsIndexitem`
-* /pets
-  * `PetsIndex`
-    * `PetsIndexItem`
+  *  `ProductsIndex`
+     * `ProductsIndexitem`
