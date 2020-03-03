@@ -63,6 +63,7 @@
 -index on user_id, 
 -index on product_id,
 
+`Catagories Table`
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
