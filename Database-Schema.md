@@ -1,4 +1,4 @@
-`Users Table`
+`users`
 
 | column name     | data type | details               |
 |-----------------|-----------|-----------------------|
@@ -15,7 +15,7 @@
 -index on session_token, unique: true
 
 
-`Products Table`
+`products`
 
 | column_name | data type | details               |
 |-------------|-----------|-----------------------|
@@ -33,7 +33,7 @@
 -index on id, unique: true
 -index on category_id
 
-`Shopping Cart Table`
+`shopping_cart`
 
 | column_name | data type | details     |
 |-------------|-----------|-------------|
@@ -48,7 +48,7 @@
 -index on product_id, 
 
 
-`Reviews Table`
+`reviews`
 
 | column_name | data type | details               |
 |-------------|-----------|-----------------------|
@@ -63,7 +63,7 @@
 -index on user_id, 
 -index on product_id,
 
-`Catagories Table`
+`category`
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
