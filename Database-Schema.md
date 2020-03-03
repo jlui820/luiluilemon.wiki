@@ -7,8 +7,6 @@
 | `email`           | string    | not null              |
 | `password_digest` | string    | not null              |
 | `session_token`   | string    | not null              |
-| `created_at`      | date      | not null              |
-| `updated_at`      | date      | not null              |
 
 -index on username, unique: true
 -index on email, unique: true
@@ -27,8 +25,6 @@
 | `size`        | string    | not null              |
 | `details`     | string    | not null              | 
 | `price`       | integer   | not null              |
-| `created_at`  | date      | not null              |
-| `updated_at`  | date      | not null              |
 
 -index on id, unique: true
 -index on category_id
@@ -41,8 +37,6 @@
 | `product_id`  | integer   | foreign_key |
 | `user_id`     | integer   | foreign_key |
 | `quantity`    | integer   | not null.   |
-| `created_at`  | date      | not null    |
-| `updated_at`  | date      | not null    |
 
 -index on user_id, unique: true
 -index on product_id, 
@@ -57,8 +51,6 @@
 | `product_id`  | integer   | foreign key, not null |
 | `body`        | string    | not null              |
 | `rating`      | integer   | not null              |
-| `created_at`  | date      | not null              |
-| `update_at`   | date      | not null              |
 
 -index on user_id, 
 -index on product_id,
