@@ -14,3 +14,6 @@ The following routes, defined in App, will render components between `NavBar` an
 * `/products`
   * `ProductsIndex`
     *`ProductsIndexitem`
+* /pets
+  * `PetsIndex`
+    * `PetsIndexItem`
