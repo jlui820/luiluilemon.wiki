@@ -1,7 +1,7 @@
 ## API End Points
 
 HTML
-`* Get /StaticPagesController#root`
+* `Get /StaticPagesController#root`
 
 Users
 
