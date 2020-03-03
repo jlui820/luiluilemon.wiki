@@ -17,32 +17,32 @@
 
 `products`
 
-| column_name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | primary_key, not null |
-| category_id | integer   | foreign_key, not null |
-| type        | string    | not null              |
-| name        | string    | not null              |
-| description | string    | not null              |
-| size        | string    | not null              |
-| details     | string    | not null              | 
-| price       | integer   | not null              |
-| created_at  | date      | not null              |
-| updated_at  | date      | not null              |
+| column_name   | data type | details               |
+|---------------|-----------|-----------------------|
+| `id`          | integer   | primary_key, not null |
+| `category_id` | integer   | foreign_key, not null |
+| `type`        | string    | not null              |
+| `name`        | string    | not null              |
+| `description` | string    | not null              |
+| `size`        | string    | not null              |
+| `details`     | string    | not null              | 
+| `price`       | integer   | not null              |
+| `created_at`  | date      | not null              |
+| `updated_at`  | date      | not null              |
 
 -index on id, unique: true
 -index on category_id
 
 `shopping_cart`
 
-| column_name | data type | details     |
-|-------------|-----------|-------------|
-| id          | integer   | primary_key |
-| product_id  | integer   | foreign_key |
-| user_id     | integer   | foreign_key |
-| quantity    | integer   | not null
-| created_at  | date      | not null    |
-| updated_at  | date      | not null    |
+| column_name   | data type | details     |
+|---------------|-----------|-------------|
+| `id`          | integer   | primary_key |
+| `product_id`  | integer   | foreign_key |
+| `user_id`     | integer   | foreign_key |
+| `quantity`    | integer   | not null.   |
+| `created_at`  | date      | not null    |
+| `updated_at`  | date      | not null    |
 
 -index on user_id, unique: true
 -index on product_id, 
@@ -50,26 +50,26 @@
 
 `reviews`
 
-| column_name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | primary key, not null |
-| user_id     | integer   | foreign key, not null |
-| product_id  | integer   | foreign key, not null |
-| body        | string    | not null              |
-| rating      | integer   | not null              |
-| created_at  | date      | not null              |
-| update_at   | date      | not null              |
+| column_name   | data type | details               |
+|---------------|-----------|-----------------------|
+| `id`          | integer   | primary key, not null |
+| `user_id`     | integer   | foreign key, not null |
+| `product_id`  | integer   | foreign key, not null |
+| `body`        | string    | not null              |
+| `rating`      | integer   | not null              |
+| `created_at`  | date      | not null              |
+| `update_at`   | date      | not null              |
 
 -index on user_id, 
 -index on product_id,
 
 `category`
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| Women       | string    | not null              |
-| Men         | string    | not null              |
-| Accessories | string    | not null              |
+| column name   | data type | details               |
+|---------------|-----------|-----------------------|
+| `id`          | integer   | not null, primary key |
+| `Women`       | string    | not null              |
+| `Men`         | string    | not null              |
+| `Accessories` | string    | not null              |
 
 
 
