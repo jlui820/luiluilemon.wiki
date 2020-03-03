@@ -13,4 +13,13 @@ The following routes, defined in App, will render components between `NavBar` an
   * `SessionForm`
 * `/products`
   *  `ProductsIndex`
-     * `ProductsIndexitem`
+* `/products/:id`
+  *  `ProductsShow`
+      * `type`
+      * `name`
+      * `description`
+      * `size`
+      * `details`
+      * `price`
+* `/cart/`
+  * `users cart`
