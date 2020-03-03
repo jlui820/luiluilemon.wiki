@@ -3,6 +3,7 @@
 | column name     | data type | details               |
 |-----------------|-----------|-----------------------|
 | id              | integer   | not null, primary key |
+| username        | string    | not null              |
 | email           | string    | not null              |
 | password_digest | string    | not null              |
 | session_token   | string    | not null              |
@@ -18,17 +19,19 @@
 
 | column_name | data type | details               |
 |-------------|-----------|-----------------------|
-| id          | interger  | primary_key, not null |
+| id          | integer   | primary_key, not null |
+| category_id | integer   | foreign_key, not null |
 | type        | string    | not null              |
 | name        | string    | not null              |
 | description | string    | not null              |
 | size        | string    | not null              |
-| details     | string    | not null               
+| details     | string    | not null              | 
 | price       | integer   | not null              |
 | created_at  | date      | not null              |
 | updated_at  | date      | not null              |
 
 -index on id, unique: true
+-index on category_id
 
 `Shopping Cart Table`
 
@@ -59,3 +62,13 @@
 
 -index on user_id, 
 -index on product_id,
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| Women       | string    | not null              |
+| Men         | string    | not null              |
+| Accessories | string    | not null              |
+
+
+
