@@ -26,10 +26,6 @@
 | `price`       | integer   | not null              |
 
 
-change to category
--index on id, unique: true
--index on category_id
-
 
 
 `shopping_cart`
