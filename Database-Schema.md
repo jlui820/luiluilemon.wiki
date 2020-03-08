@@ -18,7 +18,6 @@
 | column_name   | data type | details               |
 |---------------|-----------|-----------------------|
 | `id`          | integer   | primary_key, not null |
-| `category_id` | integer   | foreign_key, not null |
 | `type`        | string    | not null              |
 | `name`        | string    | not null              |
 | `description` | string    | not null              |
